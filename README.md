@@ -1,2 +1,2 @@
-# -bLockerman-s-Minesweeper
+# bLockermans-Minesweeper
 Roblox  bLockerman's Minesweeperscript.
